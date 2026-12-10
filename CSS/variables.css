@@ -1,0 +1,13 @@
+:root {
+  --color-granate-oscuro: #40131F;
+  --color-rosa: #BDA5AD;
+  --color-granate: #593945;
+  --color-fondo: #F2F2F2;
+  --color-texto: #333340;
+
+  --espacio-1: .5rem;
+  --espacio-2: 1rem;
+  --espacio-3: 2rem;
+
+  --radio: .75rem;
+}
